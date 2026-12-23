@@ -1,4 +1,4 @@
-<h1 align="center">Full-Stack & AI Applied Engineer (FastAPI, Next.js, RAG, WebSockets Voice AI) | 65+ Merged OSS PRs | Immediate Joiner  </h1>
+<h1 align="center">Full-Stack & AI Applied Engineer (FastAPI, Next.js, RAG, WebSockets Voice AI, Chatbot) | 65+ Merged OSS PRs | Immediate Joiner  </h1>
 
 
  <p align="center">
